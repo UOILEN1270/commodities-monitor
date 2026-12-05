@@ -11933,15 +11933,15 @@
     },
     "2026-12-05": {
       "global": {
-        "gold": 3820.1,
-        "silver": 46.5,
-        "platinum": 1362.5,
-        "palladium": 966.5,
-        "copper": 5.68,
-        "aluminum": 2880.75,
-        "wti": 83.07,
-        "brent": 91.44,
-        "natgas": 3.55
+        "gold": 3783.3,
+        "silver": 45.68,
+        "platinum": 1351.1,
+        "palladium": 956.3,
+        "copper": 5.58,
+        "aluminum": 2929.25,
+        "wti": 83.15,
+        "brent": 91.63,
+        "natgas": 3.58
       },
       "domestic": {
         "au": 784.8,
@@ -13169,7 +13169,7 @@
       "dxy": 105.26
     },
     "2026-12-05": {
-      "dxy": 104.94
+      "dxy": 104.9
     }
   },
   "meta": {
