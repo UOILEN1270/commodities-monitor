@@ -1,6 +1,6 @@
 {
   "commodities": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "global": {
       "gold": 3783.3,
       "silver": 45.68,
@@ -56,43 +56,43 @@
     },
     "change_1d": {
       "global": {
-        "gold": 3.26,
-        "silver": 5.11,
-        "platinum": 3.52,
-        "palladium": 2.66,
-        "copper": 0.18,
-        "aluminum": 2.83,
-        "wti": 0.51,
-        "brent": 0.76,
-        "natgas": -2.19
+        "gold": 0.0,
+        "silver": 0.0,
+        "platinum": 0.0,
+        "palladium": 0.0,
+        "copper": 0.0,
+        "aluminum": 0.0,
+        "wti": 0.0,
+        "brent": 0.0,
+        "natgas": 0.0
       },
       "domestic": {
-        "au": -2.69,
-        "ag": -7.03,
-        "cu": -1.46,
-        "al": 0.17,
-        "zn": 0.21,
-        "ni": -1.31,
-        "pb": 0.13,
-        "sn": -5.41,
-        "rb": -0.23,
-        "hc": -0.13,
-        "i": -0.31,
-        "lc": -1.81,
-        "jm": -1.65,
-        "j": 0.42
+        "au": 0.0,
+        "ag": 0.0,
+        "cu": 0.0,
+        "al": 0.0,
+        "zn": 0.0,
+        "ni": 0.0,
+        "pb": 0.0,
+        "sn": 0.0,
+        "rb": 0.0,
+        "hc": 0.0,
+        "i": 0.0,
+        "lc": 0.0,
+        "jm": 0.0,
+        "j": 0.0
       }
     },
     "change_7d": {
       "global": {
-        "gold": 3.95,
-        "silver": 5.81,
-        "platinum": 2.83,
-        "palladium": 8.82,
-        "copper": 1.09,
-        "aluminum": 3.79,
+        "gold": 3.13,
+        "silver": 4.53,
+        "platinum": 2.95,
+        "palladium": 7.33,
+        "copper": -0.36,
+        "aluminum": 5.14,
         "wti": 0.08,
-        "brent": -3.99,
+        "brent": 0.87,
         "natgas": 2.58
       },
       "domestic": {
@@ -114,31 +114,31 @@
     },
     "change_1m": {
       "global": {
-        "gold": -8.28,
-        "silver": -13.12,
-        "platinum": -12.0,
-        "palladium": -8.92,
-        "copper": -11.43,
-        "aluminum": -8.25,
-        "wti": -7.58,
-        "brent": -5.28,
-        "natgas": 19.73
+        "gold": -7.1,
+        "silver": -12.05,
+        "platinum": -12.65,
+        "palladium": -5.83,
+        "copper": -11.0,
+        "aluminum": -7.8,
+        "wti": -7.88,
+        "brent": -5.82,
+        "natgas": 20.54
       },
       "domestic": {
-        "au": -11.44,
-        "ag": -18.75,
-        "cu": -13.33,
-        "al": -11.06,
-        "zn": -7.36,
-        "ni": -4.09,
-        "pb": -4.72,
-        "sn": -13.93,
-        "rb": 0.03,
-        "hc": -0.25,
-        "i": -5.85,
-        "lc": 0.56,
-        "jm": 5.71,
-        "j": 10.36
+        "au": -10.11,
+        "ag": -17.52,
+        "cu": -11.94,
+        "al": -10.33,
+        "zn": -5.38,
+        "ni": -3.9,
+        "pb": -3.4,
+        "sn": -11.13,
+        "rb": -0.07,
+        "hc": -0.06,
+        "i": -4.33,
+        "lc": -3.51,
+        "jm": 5.52,
+        "j": 9.94
       }
     }
   },
@@ -148,54 +148,9 @@
     "gold_copper_ratio": 678.0,
     "usdcny": 6.6706
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "黄金(国际) 单日变动 +3.26%"
-    },
-    {
-      "type": "warning",
-      "message": "白银(国际) 单日变动 +5.11%"
-    },
-    {
-      "type": "warning",
-      "message": "铂金(国际) 单日变动 +3.52%"
-    },
-    {
-      "type": "info",
-      "message": "钯金(国际) 单日变动 +2.66%"
-    },
-    {
-      "type": "info",
-      "message": "铝(国际) 单日变动 +2.83%"
-    },
-    {
-      "type": "info",
-      "message": "天然气(国际) 单日变动 -2.19%"
-    },
-    {
-      "type": "info",
-      "message": "沪金(国内) 单日变动 -2.69%"
-    },
-    {
-      "type": "warning",
-      "message": "沪银(国内) 单日变动 -7.03%"
-    },
-    {
-      "type": "warning",
-      "message": "沪锡(国内) 单日变动 -5.41%"
-    },
-    {
-      "type": "info",
-      "message": "碳酸锂(国内) 单日变动 -1.81%"
-    },
-    {
-      "type": "info",
-      "message": "焦煤(国内) 单日变动 -1.65%"
-    }
-  ],
+  "alerts": [],
   "meta": {
-    "updated": "2026-12-05T17:35:04.670280",
+    "updated": "2026-12-06T01:57:24.583066",
     "source": "Commodities Monitor (GH Actions)"
   }
 }
