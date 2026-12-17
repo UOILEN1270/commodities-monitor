@@ -2,168 +2,204 @@
   "commodities": {
     "date": "2026-12-17",
     "global": {
-      "gold": 3683.9,
-      "silver": 42.77,
-      "platinum": 1280.2,
-      "palladium": 882.5,
-      "copper": 5.38,
-      "aluminum": 2716.75,
-      "wti": 78.97,
-      "brent": 85.13,
-      "natgas": 3.93
+      "gold": 3693.3,
+      "silver": 43.51,
+      "platinum": 1308.2,
+      "palladium": 920.0,
+      "copper": 5.46,
+      "aluminum": 2765.25,
+      "wti": 80.46,
+      "brent": 86.83,
+      "natgas": 3.64
     },
     "domestic": {
-      "au": 792.5,
-      "ag": 10080.0,
-      "cu": 91300.0,
-      "al": 18985.0,
-      "zn": 23160.0,
-      "ni": 115100.0,
-      "pb": 15440.0,
-      "sn": 317000.0,
-      "rb": 2960.0,
-      "hc": 3133.0,
-      "i": 622.5,
+      "au": 798.52,
+      "ag": 10450.0,
+      "cu": 93020.0,
+      "al": 19270.0,
+      "zn": 23720.0,
+      "ni": 116400.0,
+      "pb": 15380.0,
+      "sn": 319790.0,
+      "rb": 2970.0,
+      "hc": 3131.0,
+      "i": 625.5,
       "lc": 88720.0,
-      "jm": 1385.0,
-      "j": 2205.5
+      "jm": 1398.5,
+      "j": 2195.5
     },
     "spread": {
       "au": {
-        "global_cny_equiv": 794.95,
-        "domestic": 792.5,
-        "spread_pct": -0.31,
+        "global_cny_equiv": 796.97,
+        "domestic": 798.52,
+        "spread_pct": 0.19,
         "unit": "CNY/g"
       },
       "ag": {
-        "global_cny_equiv": 9229.3,
-        "domestic": 10080.0,
-        "spread_pct": 9.22,
+        "global_cny_equiv": 9388.99,
+        "domestic": 10450.0,
+        "spread_pct": 11.3,
         "unit": "CNY/kg"
       },
       "cu": {
-        "global_cny_equiv": 79608.0,
-        "domestic": 91300.0,
-        "spread_pct": 14.69,
+        "global_cny_equiv": 80792.0,
+        "domestic": 93020.0,
+        "spread_pct": 15.14,
         "unit": "CNY/tonne"
       },
       "al": {
-        "global_cny_equiv": 18234.28,
-        "domestic": 18985.0,
-        "spread_pct": 4.12,
+        "global_cny_equiv": 18559.8,
+        "domestic": 19270.0,
+        "spread_pct": 3.83,
         "unit": "CNY/tonne"
       }
     },
     "change_1d": {
       "global": {
-        "gold": 0.07,
-        "silver": 1.45,
-        "platinum": 0.76,
-        "palladium": 0.8,
-        "copper": 1.51,
-        "aluminum": -1.21,
-        "wti": 3.24,
-        "brent": 3.51,
-        "natgas": 0.0
+        "gold": 0.33,
+        "silver": 3.2,
+        "platinum": 2.97,
+        "palladium": 5.08,
+        "copper": 3.02,
+        "aluminum": 0.55,
+        "wti": 5.19,
+        "brent": 5.58,
+        "natgas": -7.38
       },
       "domestic": {
-        "au": -1.05,
-        "ag": -0.92,
-        "cu": 1.65,
-        "al": 0.72,
-        "zn": 0.92,
-        "ni": 0.52,
-        "pb": 1.01,
-        "sn": 1.46,
-        "rb": 0.14,
-        "hc": 1.06,
-        "i": -0.08,
+        "au": -0.3,
+        "ag": 2.71,
+        "cu": 3.56,
+        "al": 2.23,
+        "zn": 3.36,
+        "ni": 1.65,
+        "pb": 0.62,
+        "sn": 2.36,
+        "rb": 0.47,
+        "hc": 1.0,
+        "i": 0.4,
         "lc": 4.25,
-        "jm": 1.84,
-        "j": 0.46
+        "jm": 2.83,
+        "j": 0.0
       }
     },
     "change_7d": {
       "global": {
-        "gold": -2.71,
-        "silver": -5.42,
-        "platinum": -3.68,
-        "palladium": -5.41,
-        "copper": -3.93,
-        "aluminum": -2.15,
-        "wti": -4.63,
-        "brent": -5.91,
-        "natgas": 0.77
+        "gold": -2.46,
+        "silver": -3.78,
+        "platinum": -1.57,
+        "palladium": -1.39,
+        "copper": -2.5,
+        "aluminum": -0.41,
+        "wti": -2.83,
+        "brent": -4.03,
+        "natgas": -6.67
       },
       "domestic": {
-        "au": -2.58,
-        "ag": -7.35,
-        "cu": -3.08,
-        "al": -4.02,
-        "zn": -2.71,
-        "ni": -1.46,
-        "pb": -1.28,
-        "sn": -1.32,
-        "rb": -1.33,
-        "hc": -0.22,
-        "i": -3.04,
+        "au": -1.84,
+        "ag": -3.95,
+        "cu": -1.25,
+        "al": -2.58,
+        "zn": -0.36,
+        "ni": -0.34,
+        "pb": -1.66,
+        "sn": -0.45,
+        "rb": -1.0,
+        "hc": -0.29,
+        "i": -2.57,
         "lc": 5.62,
-        "jm": -7.05,
-        "j": 1.08
+        "jm": -6.14,
+        "j": 0.62
       }
     },
     "change_1m": {
       "global": {
-        "gold": -4.74,
-        "silver": -9.84,
-        "platinum": -10.17,
-        "palladium": -9.49,
-        "copper": -10.18,
-        "aluminum": -9.55,
-        "wti": -8.56,
-        "brent": -8.67,
-        "natgas": 23.97
+        "gold": -4.5,
+        "silver": -8.28,
+        "platinum": -8.2,
+        "palladium": -5.64,
+        "copper": -8.85,
+        "aluminum": -7.94,
+        "wti": -6.83,
+        "brent": -6.84,
+        "natgas": 14.83
       },
       "domestic": {
-        "au": -4.8,
-        "ag": -11.56,
-        "cu": -9.63,
-        "al": -13.31,
-        "zn": -6.71,
-        "ni": -4.38,
-        "pb": -2.22,
-        "sn": -9.25,
-        "rb": -0.1,
-        "hc": 0.77,
-        "i": -2.96,
+        "au": -4.08,
+        "ag": -8.32,
+        "cu": -7.93,
+        "al": -12.01,
+        "zn": -4.45,
+        "ni": -3.3,
+        "pb": -2.6,
+        "sn": -8.45,
+        "rb": 0.24,
+        "hc": 0.71,
+        "i": -2.49,
         "lc": 0.25,
-        "jm": -1.63,
-        "j": 14.81
+        "jm": -0.67,
+        "j": 14.29
       }
     }
   },
   "indicators": {
-    "dxy": 106.5,
-    "gold_silver_ratio": 86.13,
-    "gold_copper_ratio": 684.7,
+    "dxy": 106.3,
+    "gold_silver_ratio": 84.88,
+    "gold_copper_ratio": 676.4,
     "usdcny": 6.7118
   },
   "alerts": [
     {
-      "type": "info",
-      "message": "铜(国际) 单日变动 +1.51%"
-    },
-    {
       "type": "warning",
-      "message": "WTI原油(国际) 单日变动 +3.24%"
-    },
-    {
-      "type": "warning",
-      "message": "布伦特(国际) 单日变动 +3.51%"
+      "message": "白银(国际) 单日变动 +3.20%"
     },
     {
       "type": "info",
-      "message": "沪铜(国内) 单日变动 +1.65%"
+      "message": "铂金(国际) 单日变动 +2.97%"
+    },
+    {
+      "type": "warning",
+      "message": "钯金(国际) 单日变动 +5.08%"
+    },
+    {
+      "type": "warning",
+      "message": "铜(国际) 单日变动 +3.02%"
+    },
+    {
+      "type": "warning",
+      "message": "WTI原油(国际) 单日变动 +5.19%"
+    },
+    {
+      "type": "warning",
+      "message": "布伦特(国际) 单日变动 +5.58%"
+    },
+    {
+      "type": "warning",
+      "message": "天然气(国际) 单日变动 -7.38%"
+    },
+    {
+      "type": "info",
+      "message": "沪银(国内) 单日变动 +2.71%"
+    },
+    {
+      "type": "warning",
+      "message": "沪铜(国内) 单日变动 +3.56%"
+    },
+    {
+      "type": "info",
+      "message": "沪铝(国内) 单日变动 +2.23%"
+    },
+    {
+      "type": "warning",
+      "message": "沪锌(国内) 单日变动 +3.36%"
+    },
+    {
+      "type": "info",
+      "message": "沪镍(国内) 单日变动 +1.65%"
+    },
+    {
+      "type": "info",
+      "message": "沪锡(国内) 单日变动 +2.36%"
     },
     {
       "type": "warning",
@@ -171,11 +207,11 @@
     },
     {
       "type": "info",
-      "message": "焦煤(国内) 单日变动 +1.84%"
+      "message": "焦煤(国内) 单日变动 +2.83%"
     }
   ],
   "meta": {
-    "updated": "2026-12-17T01:39:00.428804",
+    "updated": "2026-12-17T15:27:54.016671",
     "source": "Commodities Monitor (GH Actions)"
   }
 }
