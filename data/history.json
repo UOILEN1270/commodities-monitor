@@ -12281,14 +12281,14 @@
     },
     "2026-12-17": {
       "global": {
-        "gold": 3693.3,
-        "silver": 43.51,
-        "platinum": 1308.2,
+        "gold": 3713.3,
+        "silver": 43.54,
+        "platinum": 1313.2,
         "palladium": 920.0,
-        "copper": 5.46,
-        "aluminum": 2765.25,
-        "wti": 80.46,
-        "brent": 86.83,
+        "copper": 5.48,
+        "aluminum": 2800.0,
+        "wti": 80.39,
+        "brent": 87.2,
         "natgas": 3.64
       },
       "domestic": {
@@ -13553,7 +13553,7 @@
       "dxy": 106.27
     },
     "2026-12-17": {
-      "dxy": 106.3
+      "dxy": 106.03
     }
   },
   "meta": {
