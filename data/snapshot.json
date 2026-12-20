@@ -2,15 +2,15 @@
   "commodities": {
     "date": "2026-12-20",
     "global": {
-      "gold": 3677.9,
-      "silver": 43.14,
-      "platinum": 1320.6,
-      "palladium": 918.3,
-      "copper": 5.45,
+      "gold": 3690.1,
+      "silver": 43.52,
+      "platinum": 1334.1,
+      "palladium": 937.5,
+      "copper": 5.49,
       "aluminum": 2814.0,
-      "wti": 80.69,
-      "brent": 87.8,
-      "natgas": 3.57
+      "wti": 81.1,
+      "brent": 88.27,
+      "natgas": 3.52
     },
     "domestic": {
       "au": 791.1,
@@ -30,21 +30,21 @@
     },
     "spread": {
       "au": {
-        "global_cny_equiv": 792.71,
+        "global_cny_equiv": 795.33,
         "domestic": 791.1,
-        "spread_pct": -0.2,
+        "spread_pct": -0.53,
         "unit": "CNY/g"
       },
       "ag": {
-        "global_cny_equiv": 9298.05,
+        "global_cny_equiv": 9379.95,
         "domestic": 10175.0,
-        "spread_pct": 9.43,
+        "spread_pct": 8.48,
         "unit": "CNY/kg"
       },
       "cu": {
-        "global_cny_equiv": 80548.0,
+        "global_cny_equiv": 81139.0,
         "domestic": 90790.0,
-        "spread_pct": 12.72,
+        "spread_pct": 11.89,
         "unit": "CNY/tonne"
       },
       "al": {
@@ -56,15 +56,15 @@
     },
     "change_1d": {
       "global": {
-        "gold": 0.0,
-        "silver": 0.91,
-        "platinum": -0.04,
-        "palladium": 1.12,
-        "copper": 1.3,
+        "gold": 0.33,
+        "silver": 1.8,
+        "platinum": 0.98,
+        "palladium": 3.24,
+        "copper": 2.04,
         "aluminum": -3.93,
-        "wti": -0.69,
-        "brent": -2.47,
-        "natgas": 0.0
+        "wti": -0.18,
+        "brent": -1.94,
+        "natgas": -1.4
       },
       "domestic": {
         "au": 0.0,
@@ -85,15 +85,15 @@
     },
     "change_7d": {
       "global": {
-        "gold": -1.76,
-        "silver": -1.24,
-        "platinum": 2.55,
-        "palladium": 0.98,
-        "copper": -0.18,
+        "gold": -1.43,
+        "silver": -0.37,
+        "platinum": 3.6,
+        "palladium": 3.09,
+        "copper": 0.55,
         "aluminum": 0.82,
-        "wti": 4.52,
-        "brent": 5.73,
-        "natgas": -10.08
+        "wti": 5.05,
+        "brent": 6.3,
+        "natgas": -11.34
       },
       "domestic": {
         "au": -1.24,
@@ -114,15 +114,15 @@
     },
     "change_1m": {
       "global": {
-        "gold": 3.97,
-        "silver": 4.84,
-        "platinum": 1.83,
-        "palladium": 3.41,
-        "copper": -0.73,
+        "gold": 4.32,
+        "silver": 5.76,
+        "platinum": 2.87,
+        "palladium": 5.57,
+        "copper": 0.0,
         "aluminum": 0.83,
-        "wti": -2.29,
-        "brent": -1.54,
-        "natgas": -2.72
+        "wti": -1.79,
+        "brent": -1.01,
+        "natgas": -4.09
       },
       "domestic": {
         "au": 2.61,
@@ -143,23 +143,35 @@
     }
   },
   "indicators": {
-    "dxy": 106.29,
-    "gold_silver_ratio": 85.25,
-    "gold_copper_ratio": 674.8,
+    "dxy": 106.33,
+    "gold_silver_ratio": 84.79,
+    "gold_copper_ratio": 672.1,
     "usdcny": 6.7038
   },
   "alerts": [
+    {
+      "type": "info",
+      "message": "白银(国际) 单日变动 +1.80%"
+    },
+    {
+      "type": "warning",
+      "message": "钯金(国际) 单日变动 +3.24%"
+    },
+    {
+      "type": "info",
+      "message": "铜(国际) 单日变动 +2.04%"
+    },
     {
       "type": "warning",
       "message": "铝(国际) 单日变动 -3.93%"
     },
     {
       "type": "info",
-      "message": "布伦特(国际) 单日变动 -2.47%"
+      "message": "布伦特(国际) 单日变动 -1.94%"
     }
   ],
   "meta": {
-    "updated": "2026-12-20T14:56:20.908269",
+    "updated": "2026-12-20T23:59:56.439839",
     "source": "Commodities Monitor (GH Actions)"
   }
 }
