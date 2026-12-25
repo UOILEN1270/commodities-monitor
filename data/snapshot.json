@@ -3,14 +3,14 @@
     "date": "2026-12-25",
     "global": {
       "gold": 3646.7,
-      "silver": 42.75,
-      "platinum": 1378.4,
-      "palladium": 929.6,
-      "copper": 5.51,
-      "aluminum": 2644.5,
+      "silver": 42.42,
+      "platinum": 1378.9,
+      "palladium": 920.6,
+      "copper": 5.45,
+      "aluminum": 2735.5,
       "wti": 80.93,
-      "brent": 88.22,
-      "natgas": 3.12
+      "brent": 90.8,
+      "natgas": 3.44
     },
     "domestic": {
       "au": 784.64,
@@ -24,7 +24,7 @@
       "rb": 2961.0,
       "hc": 3118.0,
       "i": 620.0,
-      "lc": 91000.0,
+      "lc": 86580.0,
       "jm": 1394.0,
       "j": 2009.5
     },
@@ -36,35 +36,35 @@
         "unit": "CNY/g"
       },
       "ag": {
-        "global_cny_equiv": 9180.04,
+        "global_cny_equiv": 9109.18,
         "domestic": 10151.0,
-        "spread_pct": 10.58,
+        "spread_pct": 11.44,
         "unit": "CNY/kg"
       },
       "cu": {
-        "global_cny_equiv": 81134.0,
+        "global_cny_equiv": 80251.0,
         "domestic": 91430.0,
-        "spread_pct": 12.69,
+        "spread_pct": 13.93,
         "unit": "CNY/tonne"
       },
       "al": {
-        "global_cny_equiv": 17662.88,
+        "global_cny_equiv": 18270.68,
         "domestic": 18500.0,
-        "spread_pct": 4.74,
+        "spread_pct": 1.26,
         "unit": "CNY/tonne"
       }
     },
     "change_1d": {
       "global": {
         "gold": -0.17,
-        "silver": -0.09,
-        "platinum": -0.25,
-        "palladium": 0.17,
-        "copper": -0.18,
-        "aluminum": -0.13,
+        "silver": -0.86,
+        "platinum": -0.21,
+        "palladium": -0.8,
+        "copper": -1.27,
+        "aluminum": 3.3,
         "wti": 0.21,
-        "brent": 0.3,
-        "natgas": 1.3
+        "brent": 3.23,
+        "natgas": 11.69
       },
       "domestic": {
         "au": 0.0,
@@ -78,7 +78,7 @@
         "rb": 0.0,
         "hc": 0.0,
         "i": 0.0,
-        "lc": 0.0,
+        "lc": -4.86,
         "jm": 0.0,
         "j": 0.0
       }
@@ -86,14 +86,14 @@
     "change_7d": {
       "global": {
         "gold": -0.77,
-        "silver": -0.81,
-        "platinum": 4.34,
-        "palladium": 0.55,
-        "copper": 0.73,
-        "aluminum": -6.13,
+        "silver": -1.58,
+        "platinum": 4.38,
+        "palladium": -0.42,
+        "copper": -0.37,
+        "aluminum": -2.9,
         "wti": -0.15,
-        "brent": -0.01,
-        "natgas": -12.61
+        "brent": 2.91,
+        "natgas": -3.64
       },
       "domestic": {
         "au": -0.82,
@@ -107,7 +107,7 @@
         "rb": 0.48,
         "hc": 0.39,
         "i": -0.32,
-        "lc": -1.47,
+        "lc": -6.26,
         "jm": 2.73,
         "j": 1.34
       }
@@ -115,14 +115,14 @@
     "change_1m": {
       "global": {
         "gold": 2.41,
-        "silver": 5.17,
-        "platinum": 10.25,
-        "palladium": 9.62,
-        "copper": 1.1,
-        "aluminum": -5.11,
+        "silver": 4.35,
+        "platinum": 10.29,
+        "palladium": 8.56,
+        "copper": 0.0,
+        "aluminum": -1.85,
         "wti": -3.12,
-        "brent": -2.16,
-        "natgas": -15.68
+        "brent": 0.7,
+        "natgas": -7.03
       },
       "domestic": {
         "au": 3.47,
@@ -136,7 +136,7 @@
         "rb": -3.39,
         "hc": -1.48,
         "i": -5.78,
-        "lc": 3.41,
+        "lc": -1.61,
         "jm": -6.13,
         "j": -1.5
       }
@@ -144,13 +144,30 @@
   },
   "indicators": {
     "dxy": 106.06,
-    "gold_silver_ratio": 85.3,
-    "gold_copper_ratio": 661.8,
+    "gold_silver_ratio": 85.97,
+    "gold_copper_ratio": 669.1,
     "usdcny": 6.6791
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "铝(国际) 单日变动 +3.30%"
+    },
+    {
+      "type": "warning",
+      "message": "布伦特(国际) 单日变动 +3.23%"
+    },
+    {
+      "type": "warning",
+      "message": "天然气(国际) 单日变动 +11.69%"
+    },
+    {
+      "type": "warning",
+      "message": "碳酸锂(国内) 单日变动 -4.86%"
+    }
+  ],
   "meta": {
-    "updated": "2026-12-25T00:56:08.717133",
+    "updated": "2026-12-25T07:12:36.108002",
     "source": "Commodities Monitor (GH Actions)"
   }
 }
