@@ -1,6 +1,6 @@
 {
   "commodities": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "global": {
       "gold": 3646.7,
       "silver": 42.42,
@@ -85,15 +85,15 @@
     },
     "change_7d": {
       "global": {
-        "gold": -0.85,
-        "silver": -0.77,
-        "platinum": 4.38,
-        "palladium": 1.38,
-        "copper": 1.3,
-        "aluminum": -6.61,
-        "wti": -0.39,
-        "brent": 0.87,
-        "natgas": -3.64
+        "gold": -1.18,
+        "silver": -2.53,
+        "platinum": 3.36,
+        "palladium": -1.8,
+        "copper": -0.73,
+        "aluminum": -2.79,
+        "wti": -0.21,
+        "brent": 2.87,
+        "natgas": -2.27
       },
       "domestic": {
         "au": -1.02,
@@ -114,31 +114,31 @@
     },
     "change_1m": {
       "global": {
-        "gold": 1.42,
-        "silver": 1.56,
-        "platinum": 7.55,
-        "palladium": 5.45,
-        "copper": 0.18,
-        "aluminum": -1.31,
-        "wti": -4.66,
-        "brent": -0.9,
-        "natgas": -4.44
+        "gold": -0.76,
+        "silver": -3.33,
+        "platinum": 5.07,
+        "palladium": 3.32,
+        "copper": -2.68,
+        "aluminum": -1.81,
+        "wti": -2.46,
+        "brent": 0.55,
+        "natgas": -1.71
       },
       "domestic": {
-        "au": 2.09,
-        "ag": 2.85,
-        "cu": 3.45,
-        "al": -14.11,
-        "zn": 0.88,
-        "ni": -6.88,
-        "pb": 0.49,
-        "sn": 8.25,
-        "rb": -3.19,
-        "hc": -1.76,
-        "i": -5.3,
-        "lc": 3.07,
-        "jm": -8.73,
-        "j": -3.42
+        "au": -0.63,
+        "ag": -4.66,
+        "cu": 0.49,
+        "al": -15.29,
+        "zn": 0.5,
+        "ni": -7.95,
+        "pb": 0.78,
+        "sn": 2.62,
+        "rb": -2.23,
+        "hc": -2.14,
+        "i": -4.94,
+        "lc": 5.1,
+        "jm": -7.64,
+        "j": -4.28
       }
     }
   },
@@ -150,7 +150,7 @@
   },
   "alerts": [],
   "meta": {
-    "updated": "2026-12-26T15:23:45.734399",
+    "updated": "2026-12-27T00:12:09.299513",
     "source": "Commodities Monitor (GH Actions)"
   }
 }
