@@ -78,12 +78,12 @@
     }
   },
   "indicators": {
-    "dxy": 107.45,
+    "dxy": 107.44,
     "usdcny": 6.6665
   },
   "alerts": [],
   "meta": {
-    "updated": "2027-01-01T01:44:05.510570",
+    "updated": "2027-01-01T16:58:26.649067",
     "source": "Commodities Monitor (GH Actions)"
   }
 }
